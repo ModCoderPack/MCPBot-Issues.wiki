@@ -1,0 +1,5 @@
+- Migrations
+  - [1.8.9 to 1.9](1.8.9-to-1.9-migration)
+  - [1.9 to 1.9.4](1.9-to-1.9.4-migration)
+  - [1.10.2 to 1.11](1.10.2-to-1.11-migration)
+  - [1.11.0 to 1.12.0](1.11.0-to-1.12.0-migration)
